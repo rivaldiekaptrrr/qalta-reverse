@@ -1,0 +1,614 @@
+<manifest versionCode="52" versionName="2.3.1" compileSdkVersion="37" compileSdkVersionCodename="17" requiredSplitTypes="base__abi,base__density" splitTypes="" package="com.tokkozhin.qaltaapp" platformBuildVersionCode="37" platformBuildVersionName="17">
+  <uses-sdk minSdkVersion="32" targetSdkVersion="36">
+  </uses-sdk>
+  <uses-permission name="android.permission.CAMERA">
+  </uses-permission>
+  <uses-permission name="android.permission.INTERNET">
+  </uses-permission>
+  <uses-permission name="android.permission.MODIFY_AUDIO_SETTINGS">
+  </uses-permission>
+  <uses-permission name="android.permission.POST_NOTIFICATIONS">
+  </uses-permission>
+  <uses-permission name="android.permission.READ_EXTERNAL_STORAGE" maxSdkVersion="32">
+  </uses-permission>
+  <uses-permission name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED">
+  </uses-permission>
+  <uses-permission name="android.permission.RECORD_AUDIO">
+  </uses-permission>
+  <uses-permission name="android.permission.VIBRATE">
+  </uses-permission>
+  <uses-permission name="android.permission.WRITE_EXTERNAL_STORAGE" maxSdkVersion="32">
+  </uses-permission>
+  <queries >
+    <intent >
+      <action name="android.intent.action.VIEW">
+      </action>
+      <category name="android.intent.category.BROWSABLE">
+      </category>
+      <data scheme="https">
+      </data>
+    </intent>
+    <intent >
+      <action name="android.intent.action.OPEN_DOCUMENT_TREE">
+      </action>
+    </intent>
+    <intent >
+      <action name="android.intent.action.VIEW">
+      </action>
+      <data mimeType="*/*">
+      </data>
+    </intent>
+    <intent >
+      <action name="android.intent.action.SEND">
+      </action>
+      <data mimeType="*/*">
+      </data>
+    </intent>
+    <intent >
+      <action name="android.intent.action.MAIN">
+      </action>
+      <category name="android.intent.category.LAUNCHER">
+      </category>
+    </intent>
+    <intent >
+      <action name="android.intent.action.OPEN_DOCUMENT">
+      </action>
+      <category name="android.intent.category.DEFAULT">
+      </category>
+      <category name="android.intent.category.OPENABLE">
+      </category>
+      <data mimeType="*/*">
+      </data>
+    </intent>
+    <intent >
+      <action name="android.media.action.IMAGE_CAPTURE">
+      </action>
+    </intent>
+    <intent >
+      <action name="android.media.action.ACTION_VIDEO_CAPTURE">
+      </action>
+    </intent>
+    <intent >
+      <action name="android.intent.action.SENDTO">
+      </action>
+      <data scheme="mailto">
+      </data>
+    </intent>
+    <intent >
+      <action name="android.intent.action.SEND_MULTIPLE">
+      </action>
+      <category name="android.intent.category.DEFAULT">
+      </category>
+      <data mimeType="*/*">
+      </data>
+    </intent>
+    <intent >
+      <action name="android.support.customtabs.action.CustomTabsService">
+      </action>
+    </intent>
+    <intent >
+      <action name="androidx.camera.extensions.action.VENDOR_ACTION">
+      </action>
+    </intent>
+    <intent >
+      <action name="android.intent.action.GET_CONTENT">
+      </action>
+      <category name="android.intent.category.OPENABLE">
+      </category>
+      <data mimeType="*/*">
+      </data>
+    </intent>
+    <intent >
+      <action name="com.android.vending.billing.InAppBillingService.BIND">
+      </action>
+    </intent>
+    <intent >
+      <action name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND">
+      </action>
+    </intent>
+  </queries>
+  <queries >
+    <package name="com.google.android.googlequicksearchbox">
+    </package>
+    <intent >
+      <action name="android.speech.RecognitionService">
+      </action>
+    </intent>
+  </queries>
+  <queries >
+    <package name="com.google.android.tts">
+    </package>
+    <intent >
+      <action name="android.speech.RecognitionService">
+      </action>
+    </intent>
+  </queries>
+  <queries >
+    <package name="com.google.android.as">
+    </package>
+    <intent >
+      <action name="android.speech.RecognitionService">
+      </action>
+    </intent>
+  </queries>
+  <uses-feature name="android.hardware.camera" required="false">
+  </uses-feature>
+  <uses-feature name="android.hardware.microphone" required="false">
+  </uses-feature>
+  <uses-permission name="android.permission.ACCESS_NETWORK_STATE">
+  </uses-permission>
+  <uses-permission name="android.permission.RECEIVE_BOOT_COMPLETED">
+  </uses-permission>
+  <uses-permission name="android.permission.WAKE_LOCK">
+  </uses-permission>
+  <uses-permission name="android.permission.FOREGROUND_SERVICE">
+  </uses-permission>
+  <uses-permission name="com.google.android.c2dm.permission.RECEIVE">
+  </uses-permission>
+  <uses-permission name="com.android.vending.BILLING">
+  </uses-permission>
+  <permission name="com.tokkozhin.qaltaapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" protectionLevel="0x2">
+  </permission>
+  <uses-permission name="com.tokkozhin.qaltaapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION">
+  </uses-permission>
+  <uses-permission name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE">
+  </uses-permission>
+  <uses-permission name="com.sec.android.provider.badge.permission.READ">
+  </uses-permission>
+  <uses-permission name="com.sec.android.provider.badge.permission.WRITE">
+  </uses-permission>
+  <uses-permission name="com.htc.launcher.permission.READ_SETTINGS">
+  </uses-permission>
+  <uses-permission name="com.htc.launcher.permission.UPDATE_SHORTCUT">
+  </uses-permission>
+  <uses-permission name="com.sonyericsson.home.permission.BROADCAST_BADGE">
+  </uses-permission>
+  <uses-permission name="com.sonymobile.home.permission.PROVIDER_INSERT_BADGE">
+  </uses-permission>
+  <uses-permission name="com.anddoes.launcher.permission.UPDATE_COUNT">
+  </uses-permission>
+  <uses-permission name="com.majeur.launcher.permission.UPDATE_BADGE">
+  </uses-permission>
+  <uses-permission name="com.huawei.android.launcher.permission.CHANGE_BADGE">
+  </uses-permission>
+  <uses-permission name="com.huawei.android.launcher.permission.READ_SETTINGS">
+  </uses-permission>
+  <uses-permission name="com.huawei.android.launcher.permission.WRITE_SETTINGS">
+  </uses-permission>
+  <uses-permission name="android.permission.READ_APP_BADGE">
+  </uses-permission>
+  <uses-permission name="com.oppo.launcher.permission.READ_SETTINGS">
+  </uses-permission>
+  <uses-permission name="com.oppo.launcher.permission.WRITE_SETTINGS">
+  </uses-permission>
+  <uses-permission name="me.everything.badger.permission.BADGE_COUNT_READ">
+  </uses-permission>
+  <uses-permission name="me.everything.badger.permission.BADGE_COUNT_WRITE">
+  </uses-permission>
+  <application theme="@0x7f14000d" label="@0x7f130021" icon="@0x7f100000" name="com.pairip.application.Application" allowBackup="true" supportsRtl="true" extractNativeLibs="false" roundIcon="@0x7f100004" appComponentFactory="androidx.core.app.CoreComponentFactory" requestLegacyExternalStorage="true" localeConfig="@0x7f160008" enableOnBackInvokedCallback="true">
+    <meta-data name="expo.modules.updates.ENABLED" value="false">
+    </meta-data>
+    <meta-data name="expo.modules.updates.ENABLE_BSDIFF_PATCH_SUPPORT" value="true">
+    </meta-data>
+    <meta-data name="expo.modules.updates.EXPO_UPDATES_CHECK_ON_LAUNCH" value="ALWAYS">
+    </meta-data>
+    <meta-data name="expo.modules.updates.EXPO_UPDATES_LAUNCH_WAIT_MS" value="0">
+    </meta-data>
+    <activity theme="@0x7f140291" name="com.tokkozhin.qaltaapp.MainActivity" exported="true" launchMode="2" screenOrientation="1" configChanges="0x80002fb4" windowSoftInputMode="0x10">
+      <intent-filter >
+        <action name="android.intent.action.MAIN">
+        </action>
+        <category name="android.intent.category.LAUNCHER">
+        </category>
+      </intent-filter>
+      <intent-filter >
+        <action name="android.intent.action.VIEW">
+        </action>
+        <category name="android.intent.category.DEFAULT">
+        </category>
+        <category name="android.intent.category.BROWSABLE">
+        </category>
+        <data scheme="qalta">
+        </data>
+        <data scheme="exp+qalta">
+        </data>
+      </intent-filter>
+      <intent-filter data-generated="true">
+        <action name="android.intent.action.VIEW">
+        </action>
+        <data mimeType="application/pdf">
+        </data>
+        <data mimeType="text/plain">
+        </data>
+        <data mimeType="text/csv">
+        </data>
+        <data mimeType="text/comma-separated-values">
+        </data>
+        <data mimeType="text/tab-separated-values">
+        </data>
+        <data mimeType="application/csv">
+        </data>
+        <data mimeType="application/vnd.ms-excel">
+        </data>
+        <data mimeType="text/*">
+        </data>
+        <data mimeType="image/*">
+        </data>
+        <category name="android.intent.category.DEFAULT">
+        </category>
+      </intent-filter>
+      <intent-filter >
+        <action name="android.intent.action.SEND">
+        </action>
+        <data mimeType="image/*">
+        </data>
+        <data mimeType="text/*">
+        </data>
+        <data mimeType="text/csv">
+        </data>
+        <data mimeType="text/comma-separated-values">
+        </data>
+        <data mimeType="application/csv">
+        </data>
+        <data mimeType="application/vnd.ms-excel">
+        </data>
+        <data mimeType="application/pdf">
+        </data>
+        <category name="android.intent.category.DEFAULT">
+        </category>
+      </intent-filter>
+    </activity>
+    <activity-alias label="@0x7f130186" name="com.tokkozhin.qaltaapp.ScanShareAlias" exported="true" targetActivity="com.tokkozhin.qaltaapp.MainActivity">
+      <intent-filter >
+        <action name="android.intent.action.SEND">
+        </action>
+        <category name="android.intent.category.DEFAULT">
+        </category>
+        <data mimeType="image/*">
+        </data>
+        <data mimeType="application/pdf">
+        </data>
+        <data mimeType="text/plain">
+        </data>
+        <data mimeType="text/csv">
+        </data>
+        <data mimeType="text/comma-separated-values">
+        </data>
+        <data mimeType="text/tab-separated-values">
+        </data>
+        <data mimeType="application/csv">
+        </data>
+        <data mimeType="application/vnd.ms-excel">
+        </data>
+        <data mimeType="text/*">
+        </data>
+      </intent-filter>
+    </activity-alias>
+    <activity theme="@0x010302e3" name="com.tokkozhin.qaltaapp.BudgetWidgetConfigurationActivity" exported="true">
+      <intent-filter >
+        <action name="android.appwidget.action.APPWIDGET_CONFIGURE">
+        </action>
+      </intent-filter>
+    </activity>
+    <receiver label="@0x7f1300a5" name="com.tokkozhin.qaltaapp.HomeSummaryWidgetProvider" exported="true">
+      <intent-filter >
+        <action name="android.appwidget.action.APPWIDGET_UPDATE">
+        </action>
+        <action name="expo.modules.widgets.ACTION_WIDGET_INTERACTION">
+        </action>
+      </intent-filter>
+      <meta-data name="android.appwidget.provider" resource="@0x7f160005">
+      </meta-data>
+      <meta-data name="expo.modules.widgets.NAME" value="HomeSummaryWidget">
+      </meta-data>
+    </receiver>
+    <receiver label="@0x7f13018b" name="com.tokkozhin.qaltaapp.SpendingComparisonWidgetProvider" exported="true">
+      <intent-filter >
+        <action name="android.appwidget.action.APPWIDGET_UPDATE">
+        </action>
+        <action name="expo.modules.widgets.ACTION_WIDGET_INTERACTION">
+        </action>
+      </intent-filter>
+      <meta-data name="android.appwidget.provider" resource="@0x7f160010">
+      </meta-data>
+      <meta-data name="expo.modules.widgets.NAME" value="SpendingComparisonWidget">
+      </meta-data>
+    </receiver>
+    <receiver label="@0x7f13002a" name="com.tokkozhin.qaltaapp.BudgetWidgetProvider" exported="true">
+      <intent-filter >
+        <action name="android.appwidget.action.APPWIDGET_UPDATE">
+        </action>
+        <action name="expo.modules.widgets.ACTION_WIDGET_INTERACTION">
+        </action>
+      </intent-filter>
+      <meta-data name="android.appwidget.provider" resource="@0x7f160000">
+      </meta-data>
+      <meta-data name="expo.modules.widgets.NAME" value="BudgetWidget">
+      </meta-data>
+    </receiver>
+    <meta-data name="org.unimodules.core.AppLoader#react-native-headless" value="expo.modules.adapters.react.apploader.RNHeadlessAppLoader">
+    </meta-data>
+    <meta-data name="com.facebook.soloader.enabled" value="true">
+    </meta-data>
+    <meta-data name="io.sentry.auto-init" value="false">
+    </meta-data>
+    <receiver name="expo.modules.widgets.notifications.ExpoWidgetsNotificationReceiver" exported="false">
+    </receiver>
+    <provider name="expo.modules.filesystem.FileSystemFileProvider" exported="false" authorities="com.tokkozhin.qaltaapp.FileSystemFileProvider" grantUriPermissions="true">
+      <meta-data name="android.support.FILE_PROVIDER_PATHS" resource="@0x7f160004">
+      </meta-data>
+    </provider>
+    <provider name="expo.modules.sharing.SharingFileProvider" exported="false" authorities="com.tokkozhin.qaltaapp.SharingFileProvider" grantUriPermissions="true">
+      <meta-data name="android.support.FILE_PROVIDER_PATHS" resource="@0x7f16000f">
+      </meta-data>
+    </provider>
+    <service label="Qalta" name="expo.modules.qaltabanknotifications.BankNotificationListener" permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" exported="false">
+      <intent-filter >
+        <action name="android.service.notification.NotificationListenerService">
+        </action>
+      </intent-filter>
+    </service>
+    <provider name="expo.modules.clipboard.ClipboardFileProvider" exported="false" authorities="com.tokkozhin.qaltaapp.ClipboardFileProvider" grantUriPermissions="true">
+      <meta-data name="expo.modules.clipboard.CLIPBOARD_FILE_PROVIDER_PATHS" resource="@0x7f160001">
+      </meta-data>
+    </provider>
+    <service name="com.google.android.gms.metadata.ModuleDependencies" enabled="false" exported="false">
+      <intent-filter >
+        <action name="com.google.android.gms.metadata.MODULE_DEPENDENCIES">
+        </action>
+      </intent-filter>
+      <meta-data name="photopicker_activity:0:required" value="">
+      </meta-data>
+    </service>
+    <activity name="com.canhub.cropper.CropImageActivity" exported="false">
+    </activity>
+    <activity theme="@0x7f140294" name="expo.modules.imagepicker.ExpoCropImageActivity" exported="false">
+    </activity>
+    <provider name="expo.modules.imagepicker.fileprovider.ImagePickerFileProvider" exported="false" authorities="com.tokkozhin.qaltaapp.ImagePickerFileProvider" grantUriPermissions="true">
+      <meta-data name="android.support.FILE_PROVIDER_PATHS" resource="@0x7f160006">
+      </meta-data>
+    </provider>
+    <provider name="expo.modules.mailcomposer.MailComposerFileProvider" exported="false" authorities="com.tokkozhin.qaltaapp.MailComposerFileProvider" grantUriPermissions="true">
+      <meta-data name="android.support.FILE_PROVIDER_PATHS" resource="@0x7f16000d">
+      </meta-data>
+    </provider>
+    <service name="expo.modules.notifications.service.ExpoFirebaseMessagingService" exported="false">
+      <intent-filter priority="4294967295">
+        <action name="com.google.firebase.MESSAGING_EVENT">
+        </action>
+      </intent-filter>
+    </service>
+    <receiver name="expo.modules.notifications.service.NotificationsService" enabled="true" exported="false">
+      <intent-filter priority="4294967295">
+        <action name="expo.modules.notifications.NOTIFICATION_EVENT">
+        </action>
+        <action name="android.intent.action.BOOT_COMPLETED">
+        </action>
+        <action name="android.intent.action.REBOOT">
+        </action>
+        <action name="android.intent.action.QUICKBOOT_POWERON">
+        </action>
+        <action name="com.htc.intent.action.QUICKBOOT_POWERON">
+        </action>
+        <action name="android.intent.action.MY_PACKAGE_REPLACED">
+        </action>
+      </intent-filter>
+    </receiver>
+    <activity theme="@0x01030010" name="expo.modules.notifications.service.NotificationForwarderActivity" exported="false" taskAffinity="" excludeFromRecents="true" launchMode="0" noHistory="true">
+    </activity>
+    <activity theme="@0x01030010" name="expo.modules.webbrowser.BrowserProxyActivity" exported="false" taskAffinity=".webContainer" launchMode="1">
+    </activity>
+    <uses-library name="androidx.camera.extensions.impl" required="false">
+    </uses-library>
+    <service name="androidx.camera.core.impl.MetadataHolderService" enabled="false" exported="false">
+      <meta-data name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" value="androidx.camera.camera2.Camera2Config$DefaultProvider">
+      </meta-data>
+    </service>
+    <meta-data name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule" value="GlideModule">
+    </meta-data>
+    <provider name="com.squareup.picasso.PicassoProvider" exported="false" authorities="com.tokkozhin.qaltaapp.com.squareup.picasso">
+    </provider>
+    <activity theme="@0x01030055" name="androidx.glance.appwidget.action.ActionTrampolineActivity" enabled="true" exported="false" excludeFromRecents="true">
+    </activity>
+    <activity theme="@0x7f1403dd" name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity" enabled="true" exported="false" taskAffinity="androidx.glance.appwidget.ListAdapterCallbackTrampoline" launchMode="3" noHistory="true">
+    </activity>
+    <receiver name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver" enabled="true" exported="false">
+    </receiver>
+    <receiver name="androidx.glance.appwidget.UnmanagedSessionReceiver" enabled="true" exported="false">
+    </receiver>
+    <receiver name="androidx.glance.appwidget.MyPackageReplacedReceiver" enabled="true" exported="false">
+      <intent-filter >
+        <action name="android.intent.action.MY_PACKAGE_REPLACED">
+        </action>
+      </intent-filter>
+    </receiver>
+    <service name="androidx.glance.appwidget.GlanceRemoteViewsService" permission="android.permission.BIND_REMOTEVIEWS" exported="true">
+    </service>
+    <service name="androidx.work.multiprocess.RemoteWorkManagerService" exported="false">
+    </service>
+    <provider name="androidx.startup.InitializationProvider" exported="false" authorities="com.tokkozhin.qaltaapp.androidx-startup">
+      <meta-data name="androidx.work.WorkManagerInitializer" value="androidx.startup">
+      </meta-data>
+      <meta-data name="androidx.emoji2.text.EmojiCompatInitializer" value="androidx.startup">
+      </meta-data>
+      <meta-data name="androidx.lifecycle.ProcessLifecycleInitializer" value="androidx.startup">
+      </meta-data>
+      <meta-data name="androidx.profileinstaller.ProfileInstallerInitializer" value="androidx.startup">
+      </meta-data>
+    </provider>
+    <service name="androidx.work.impl.background.systemalarm.SystemAlarmService" enabled="@0x7f050002" exported="false" directBootAware="false">
+    </service>
+    <service name="androidx.work.impl.background.systemjob.SystemJobService" permission="android.permission.BIND_JOB_SERVICE" enabled="@0x7f050004" exported="true" directBootAware="false">
+    </service>
+    <service name="androidx.work.impl.foreground.SystemForegroundService" enabled="@0x7f050003" exported="false" directBootAware="false">
+    </service>
+    <receiver name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver" enabled="true" exported="false" directBootAware="false">
+    </receiver>
+    <receiver name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy" enabled="false" exported="false" directBootAware="false">
+      <intent-filter >
+        <action name="android.intent.action.ACTION_POWER_CONNECTED">
+        </action>
+        <action name="android.intent.action.ACTION_POWER_DISCONNECTED">
+        </action>
+      </intent-filter>
+    </receiver>
+    <receiver name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy" enabled="false" exported="false" directBootAware="false">
+      <intent-filter >
+        <action name="android.intent.action.BATTERY_OKAY">
+        </action>
+        <action name="android.intent.action.BATTERY_LOW">
+        </action>
+      </intent-filter>
+    </receiver>
+    <receiver name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy" enabled="false" exported="false" directBootAware="false">
+      <intent-filter >
+        <action name="android.intent.action.DEVICE_STORAGE_LOW">
+        </action>
+        <action name="android.intent.action.DEVICE_STORAGE_OK">
+        </action>
+      </intent-filter>
+    </receiver>
+    <receiver name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy" enabled="false" exported="false" directBootAware="false">
+      <intent-filter >
+        <action name="android.net.conn.CONNECTIVITY_CHANGE">
+        </action>
+      </intent-filter>
+    </receiver>
+    <receiver name="androidx.work.impl.background.systemalarm.RescheduleReceiver" enabled="false" exported="false" directBootAware="false">
+      <intent-filter >
+        <action name="android.intent.action.BOOT_COMPLETED">
+        </action>
+        <action name="android.intent.action.TIME_SET">
+        </action>
+        <action name="android.intent.action.TIMEZONE_CHANGED">
+        </action>
+      </intent-filter>
+    </receiver>
+    <receiver name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver" enabled="@0x7f050002" exported="false" directBootAware="false">
+      <intent-filter >
+        <action name="androidx.work.impl.background.systemalarm.UpdateProxies">
+        </action>
+      </intent-filter>
+    </receiver>
+    <receiver name="androidx.work.impl.diagnostics.DiagnosticsReceiver" permission="android.permission.DUMP" enabled="true" exported="true" directBootAware="false">
+      <intent-filter >
+        <action name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS">
+        </action>
+      </intent-filter>
+    </receiver>
+    <service name="androidx.room.MultiInstanceInvalidationService" exported="false" directBootAware="true">
+    </service>
+    <provider name="com.canhub.cropper.CropFileProvider" exported="false" authorities="com.tokkozhin.qaltaapp.cropper.fileprovider" grantUriPermissions="true">
+      <meta-data name="android.support.FILE_PROVIDER_PATHS" resource="@0x7f160003">
+      </meta-data>
+    </provider>
+    <activity theme="@0x01030010" name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" exported="false" excludeFromRecents="true">
+    </activity>
+    <service name="com.google.android.gms.auth.api.signin.RevocationBoundService" permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" exported="true" visibleToInstantApps="true">
+    </service>
+    <receiver name="com.google.firebase.iid.FirebaseInstanceIdReceiver" permission="com.google.android.c2dm.permission.SEND" exported="true">
+      <intent-filter >
+        <action name="com.google.android.c2dm.intent.RECEIVE">
+        </action>
+      </intent-filter>
+      <meta-data name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" value="true">
+      </meta-data>
+    </receiver>
+    <service name="com.google.firebase.messaging.FirebaseMessagingService" exported="false" directBootAware="true">
+      <intent-filter priority="4294966796">
+        <action name="com.google.firebase.MESSAGING_EVENT">
+        </action>
+      </intent-filter>
+    </service>
+    <service name="com.google.firebase.components.ComponentDiscoveryService" exported="false" directBootAware="true">
+      <meta-data name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+    </service>
+    <receiver name="com.amazon.device.iap.ResponseReceiver" permission="com.amazon.inapp.purchasing.Permission.NOTIFY" exported="true">
+      <intent-filter >
+        <action name="com.amazon.inapp.purchasing.NOTIFY">
+        </action>
+      </intent-filter>
+    </receiver>
+    <activity theme="@0x01030010" name="com.revenuecat.purchases.amazon.purchasing.ProxyAmazonBillingActivity" configChanges="0x5b0">
+    </activity>
+    <activity theme="@0x01030226" name="com.revenuecat.purchases.SimulatedStoreErrorDialogActivity" excludeFromRecents="true" configChanges="0x480">
+    </activity>
+    <meta-data name="com.google.android.play.billingclient.version" value="8.3.0">
+    </meta-data>
+    <activity theme="@0x01030010" name="com.android.billingclient.api.ProxyBillingActivity" exported="false" configChanges="0x5b0">
+    </activity>
+    <activity theme="@0x01030010" name="com.android.billingclient.api.ProxyBillingActivityV2" exported="false" configChanges="0x5b0">
+    </activity>
+    <activity theme="@0x01030010" name="com.google.android.gms.common.api.GoogleApiActivity" exported="false">
+    </activity>
+    <provider name="com.google.firebase.provider.FirebaseInitProvider" exported="false" authorities="com.tokkozhin.qaltaapp.firebaseinitprovider" initOrder="100" directBootAware="true">
+    </provider>
+    <uses-library name="androidx.window.extensions" required="false">
+    </uses-library>
+    <uses-library name="androidx.window.sidecar" required="false">
+    </uses-library>
+    <provider name="io.sentry.android.core.SentryInitProvider" exported="false" authorities="com.tokkozhin.qaltaapp.SentryInitProvider">
+    </provider>
+    <provider name="io.sentry.android.core.SentryPerformanceProvider" exported="false" authorities="com.tokkozhin.qaltaapp.SentryPerformanceProvider" initOrder="200">
+    </provider>
+    <service name="androidx.core.widget.RemoteViewsCompatService" permission="android.permission.BIND_REMOTEVIEWS">
+    </service>
+    <receiver name="androidx.profileinstaller.ProfileInstallReceiver" permission="android.permission.DUMP" enabled="true" exported="true" directBootAware="false">
+      <intent-filter >
+        <action name="androidx.profileinstaller.action.INSTALL_PROFILE">
+        </action>
+      </intent-filter>
+      <intent-filter >
+        <action name="androidx.profileinstaller.action.SKIP_FILE">
+        </action>
+      </intent-filter>
+      <intent-filter >
+        <action name="androidx.profileinstaller.action.SAVE_PROFILE">
+        </action>
+      </intent-filter>
+      <intent-filter >
+        <action name="androidx.profileinstaller.action.BENCHMARK_OPERATION">
+        </action>
+      </intent-filter>
+    </receiver>
+    <meta-data name="com.google.android.gms.version" value="@0x7f0b0009">
+    </meta-data>
+    <service name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery" exported="false">
+      <meta-data name="backend:com.google.android.datatransport.cct.CctBackendFactory" value="cct">
+      </meta-data>
+    </service>
+    <service name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" permission="android.permission.BIND_JOB_SERVICE" exported="false">
+    </service>
+    <receiver name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver" exported="false">
+    </receiver>
+    <provider name="io.sentry.ndk.SentryNdkPreloadProvider" exported="false" authorities="com.tokkozhin.qaltaapp.SentryNdkPreloadProvider" initOrder="2000000000">
+    </provider>
+    <activity theme="@0x7f140302" name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" exported="false" stateNotNeeded="true">
+    </activity>
+    <activity name="com.pairip.licensecheck.LicenseActivity" exported="false">
+    </activity>
+    <meta-data name="com.android.vending.splits.required" value="true">
+    </meta-data>
+    <meta-data name="com.android.stamp.source" value="https://play.google.com/store">
+    </meta-data>
+    <meta-data name="com.android.stamp.type" value="STAMP_TYPE_DISTRIBUTION_APK">
+    </meta-data>
+    <meta-data name="com.android.vending.splits" resource="@0x7f160011">
+    </meta-data>
+    <meta-data name="com.android.vending.derived.apk.id" value="4">
+    </meta-data>
+  </application>
+  <uses-permission name="com.android.vending.CHECK_LICENSE">
+  </uses-permission>
+</manifest>
