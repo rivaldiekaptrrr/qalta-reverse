@@ -1,0 +1,25 @@
+# Binary packages & archives (large binaries)
+*.apk
+*.apks
+*.aab
+*.ipa
+*.zip
+
+# Raw extracted APK contents (2200+ files; regenerate from Qalta.apk if needed)
+Qalta_extracted/
+
+# Temporary, log, and cache files
+*.log
+*.tmp
+*.bak
+*.swp
+__pycache__/
+*.pyc
+.cache/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
